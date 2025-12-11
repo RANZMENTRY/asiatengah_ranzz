@@ -1,0 +1,4 @@
+# ESLint ignore - Generated components from shadcn/ui
+src/components/ui/
+dist/
+node_modules/
